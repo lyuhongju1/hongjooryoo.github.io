@@ -49,10 +49,10 @@ const ENTRIES = {
     works: ["explanationism", "kriterion", "stance", "temporal"],
   },
   "cs": {
-    title: "Computer Science",
+    title: "Artificial Intelligence",
     body: [
       "I build and evaluate AI agents for science. With Justin Hill I developed GRACE, an agentic system that designs particle physics experiments and tests them in first-principles simulation.",
-      "Most of my current research concerns how such agents should be evaluated and checked. A language model may already know the answers it is tested against, and an agent's own self-checks can pass results that are wrong. I therefore study evaluations that control for prior knowledge, along with independent records of the files an agent used and the code it ran. With collaborators I also apply machine learning to predicting cancer drug response.",
+      "Most of my current research concerns how such agents should be evaluated and checked. A language model may already know the answers it is tested against. An agent's own self-checks can also pass results that are wrong. I therefore study evaluations that control for prior knowledge, along with independent records of the files an agent used and the code it ran. With collaborators I also apply machine learning to predicting cancer drug response.",
     ],
     areas: ["ai", "verification"],
     works: ["grace", "audit", "pillbox"],
@@ -61,7 +61,7 @@ const ENTRIES = {
     title: "Foundations of Physics",
     body: [
       "Foundational Explanationism (FE) holds that explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures and entities. FE carries over directly to physics. If commitment is warranted only at the fundamental level, then knowing what we are entitled to say exists means building models of that level, such as emergent spacetime, algebraic quantum theory, and quantum gravity. The physics is motivated by the philosophical view.",
-      "The philosophy is equally motivated by the physics. Quantum gravity, effective field theory, and gauge symmetry are the cases where the view is tested, and quantum theory's implications for time, emergence, and ontology raise the questions it has to answer.",
+      "The philosophy is equally motivated by the physics. Quantum gravity, effective field theory, and gauge symmetry are the cases where the view is tested. Quantum theory's implications for time, emergence, and ontology raise the questions it has to answer.",
       "My current projects take up cases in which no single fundamental level may exist. One asks how much the no-miracles argument supports if derivation between levels never ends. Others concern the role of dualities in theory choice and the several bases from which spacetime might emerge.",
     ],
     areas: ["foundations", "mathphys", "philosophy"],
@@ -79,9 +79,9 @@ const ENTRIES = {
   "cs+phil": {
     title: "Epistemology of AI Agents",
     body: [
-      "Much of my research sits where computer science meets epistemology. With J. Lee-Sursin I argued that autonomous self-correction faces a regress. This is because every check on a result calls for a further check on the checker. My current projects locate where that regress stops in the trajectories of real agents. They also ask which standards a result must meet before it counts as established in experimental particle physics, and whether a system could recognize its own creativity.",
-      "Agreement with history is one example. A design agent that proposes the upgrade an experiment later adopted seems to have shown skill. Yet the underlying language model may have read about that upgrade already. In that case the agreement carries little evidence about the agent, and I measure how often this happens.",
-      "Similar questions arise for the reports agents write. Agents often state that a requirement is met when nothing was evaluated, and their own plausibility checks can pass results that are wrong. I therefore argue that a result should rest on an independent provenance record of the files an agent read and wrote and the code it ran. <a href=\"https://github.com/lyuhongju1/hep-prov\">HEP-Prov</a>, an open-source provenance tool for agents in particle physics, puts this view into practice.",
+      "Much of my research sits where artificial intelligence meets epistemology. With J. Lee-Sursin I argued that autonomous self-correction faces a regress. This is because every check on a result calls for a further check on the checker. My current projects locate where that regress stops in the trajectories of real agents. They also ask which standards a result must meet before it counts as established in experimental particle physics. A further question is whether a system could recognize its own creativity.",
+      "Agreement with history is one example. A design agent that proposes the upgrade an experiment later adopted seems to have shown skill. Yet the underlying language model may have read about that upgrade already. In that case the agreement carries little evidence about the agent. I measure how often this happens.",
+      "Similar questions arise for the reports agents write. Agents often state that a requirement is met when nothing was evaluated. Their own plausibility checks can also pass results that are wrong. I therefore argue that a result should rest on an independent provenance record of the files an agent read and wrote and the code it ran. <a href=\"https://github.com/lyuhongju1/hep-prov\">HEP-Prov</a>, an open-source provenance tool for agents in particle physics, puts this view into practice.",
     ],
     areas: ["cogsci", "verification", "philosophy"],
     works: ["regress", "audit"],
@@ -89,8 +89,8 @@ const ENTRIES = {
   "cs+phil+phys": {
     title: "Toward a Complete Understanding of Nature",
     body: [
-      "The most important problems for a complete understanding of nature come from harnessing three fields at once, physics, philosophy, and computer science. Experiment is a large part of it, and artificial intelligence, especially in experimental physics, is increasingly central to reaching these goals. Philosophy offers guiding principles for the issues this raises, such as epistemic regress and creativity. Computation also serves philosophy directly. My current project on real patterns, for example, uses a proof and computer experiments on a simple system to test which coarse-grainings count as real.",
-      "The goal is the best scientific explanation at the foundational level, the level to which we can assign ontology. The responsibility falls on the scientist-philosopher to guide the process of inquiry and science, and to offer theories of ontology and the metaphysics thereof.",
+      "The most important problems for a complete understanding of nature come from harnessing three fields at once, physics, philosophy, and artificial intelligence. Experiment is a large part of it. Artificial intelligence, especially in experimental physics, is increasingly central to reaching these goals. Philosophy offers guiding principles for the issues this raises, such as epistemic regress and creativity. Computation also serves philosophy directly. My current project on real patterns, for example, uses a proof and computer experiments on a simple system to test which coarse-grainings count as real.",
+      "The goal is the best scientific explanation at the foundational level, the level to which we can assign ontology. The responsibility falls on the scientist-philosopher to guide the process of inquiry and science. It also falls on them to offer theories of ontology and the metaphysics thereof.",
     ],
     areas: ["ai", "philosophy", "mathphys"],
     works: ["explanationism", "grace", "audit", "regress"],
@@ -131,7 +131,9 @@ function arrow(a, b) {
 }
 
 // Approximate half-widths of each circle's label, in SVG units, for keeping arrows off the text.
-const LABEL_HALF_WIDTH = { phys: 28, phil: 40, cs: 64 };
+const LABEL_HALF_WIDTH = { phys: 28, phil: 40, cs: 42 };
+// Half-heights of the labels; the AI label wraps onto two lines.
+const LABEL_HALF_HEIGHT = { phys: 10, phil: 10, cs: 20 };
 
 // Distance from a label's center along (nx, ny) to the edge of its text box.
 function exitDist(nx, ny, halfWidth, up, down) {
@@ -143,7 +145,7 @@ function exitDist(nx, ny, halfWidth, up, down) {
 function renderHints(keys, pos) {
   let s = "";
   if (!keys.length) {
-    for (const k in pos) s += cue(pos[k][0], pos[k][1] + 20, "click");
+    for (const k in pos) s += cue(pos[k][0], pos[k][1] + LABEL_HALF_HEIGHT[k] + 10, "click");
   } else if (keys.length === 1) {
     // Arrows from the selected circle to each of the others.
     const [sx, sy] = pos[keys[0]];
@@ -152,14 +154,14 @@ function renderHints(keys, pos) {
       const [ux, uy] = pos[u];
       const len = Math.hypot(ux - sx, uy - sy), nx = (ux - sx) / len, ny = (uy - sy) / len;
       // Start just outside the selected label; stop short of the target's label and its cue line.
-      const start = exitDist(nx, ny, LABEL_HALF_WIDTH[keys[0]], 10, 10) + 8;
-      const end = exitDist(-nx, -ny, Math.max(LABEL_HALF_WIDTH[u], 42), 10, 28) + 8;
+      const start = exitDist(nx, ny, LABEL_HALF_WIDTH[keys[0]], LABEL_HALF_HEIGHT[keys[0]], LABEL_HALF_HEIGHT[keys[0]]) + 8;
+      const end = exitDist(-nx, -ny, Math.max(LABEL_HALF_WIDTH[u], 42), LABEL_HALF_HEIGHT[u], LABEL_HALF_HEIGHT[u] + 18) + 8;
       s += arrow([sx + nx * start, sy + ny * start], [ux - nx * end, uy - ny * end]);
-      s += cue(ux, uy + 20, "click to combine");
+      s += cue(ux, uy + LABEL_HALF_HEIGHT[u] + 10, "click to combine");
     }
   } else if (keys.length === 2) {
     // The overlap is too tight for an arrow; the remaining circle pulses instead (see render).
-    for (const u in pos) if (!selected.has(u)) s += cue(pos[u][0], pos[u][1] + 20, "click to combine");
+    for (const u in pos) if (!selected.has(u)) s += cue(pos[u][0], pos[u][1] + LABEL_HALF_HEIGHT[u] + 10, "click to combine");
   }
   hints.innerHTML = s;
 }
