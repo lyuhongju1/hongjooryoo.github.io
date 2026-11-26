@@ -11,9 +11,10 @@ const WORKS = {
   eosDetector: { title: "The Eos detector: a demonstrator of hybrid optical detection technology", venue: "arXiv preprint, 2026 (Eos Collaboration)", url: "https://doi.org/10.48550/arXiv.2607.20285" },
   pmt: { title: "Characterization of the Hamamatsu 8-inch R14688-100 PMT", venue: "Journal of Instrumentation, 2024", url: "https://doi.org/10.1088/1748-0221/19/02/P02032" },
   grace: { title: "GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation", venue: "arXiv preprint, 2026 (with J. Hill)", url: "https://doi.org/10.48550/arXiv.2602.15039" },
+  audit: { title: "Calibrated Artifact Auditing of an Agentic Physics Workflow", venue: "AISciK Workshop, NeurIPS 2026", url: "https://github.com/lyuhongju1/grace_audit" },
+  pillbox: { title: "Pillbox: A Leakage-Aware Foundation-Model Predictor and Lineage-Ceiling Diagnostic for Cancer Drug Response", venue: "bioRxiv preprint, 2026 (with J. Hill et al.)", url: "https://doi.org/10.64898/2026.06.08.725572" },
   uncertainty: { title: "Concerning Multiple Context-Dependence, Uncertainty, and Understanding", venue: "PhilSci-Archive, 2024", url: "https://philsci-archive.pitt.edu/id/eprint/23535" },
   idealizations: { title: "The Role of Idealizations in Context-Dependent Mapping", venue: "PhilSci-Archive, 2024", url: "https://philsci-archive.pitt.edu/23570/" },
-  functionalism: { title: "On Functionalism's Context-Dependent Explanations of Mental States", venue: "PsyArXiv, 2024", url: "https://doi.org/10.31234/osf.io/p7a4w" },
   regress: { title: "A Regress Argument Concerning Autonomous Self-Correction in AI Agents", venue: "PhilSci-Archive, 2026 (with J. Lee-Sursin)", url: "https://philsci-archive.pitt.edu/id/eprint/30629/" },
   thesis: { title: "Quantum experimentation, field theory computation, and the hard and soft modes of the black hole final state", venue: "Physics honors thesis, 2023", url: "https://doi.org/10.13140/RG.2.2.28112.52483" },
 };
@@ -24,15 +25,16 @@ const AREAS = {
   experiment: ["Dark matter & neutrino experiment", "/research/experiment"],
   philosophy: ["Explanation & understanding", "/research/philosophy"],
   foundations: ["Philosophy of quantum mechanics", "/research/foundations"],
-  cogsci: ["Philosophy of mind & cognition", "/research/cogsci"],
-  ai: ["Artificial intelligence", "/research/ai"],
+  cogsci: ["Philosophy of mind & AI", "/research/cogsci"],
+  ai: ["AI agents for science", "/research/ai"],
+  verification: ["Evaluating & verifying AI agents", "/research/verification"],
 };
 
 const ENTRIES = {
   "phys": {
     title: "Physics",
     body: [
-      "I'm interested in building models of what is most fundamental. That work spans theory and experiment, from the foundations of quantum theory to detector hardware. On the formal side: algebraic quantum theory, emergent spacetime, and quantum gravity. In nuclear theory: quantum chromodynamics in the nonperturbative regime, currently a gauge-invariant renormalization scheme for the gravitational form factors of the pion. In experiment: PMT characterization, construction, and analysis for the Eos detector, with related work on Theia and ANNIE.",
+      "I'm interested in building models of what is most fundamental. That research spans theory and experiment, from the foundations of quantum theory to detector hardware. On the formal side, algebraic quantum theory, emergent spacetime, and quantum gravity. In nuclear theory, quantum chromodynamics in the nonperturbative regime, currently a gauge-invariant renormalization scheme for the gravitational form factors of the pion. In experiment, PMT characterization, construction, and analysis for the Eos detector, with related work on Theia and ANNIE.",
     ],
     areas: ["mathphys", "theory", "experiment"],
     works: ["eos", "eosDetector", "pmt", "thesis"],
@@ -40,57 +42,63 @@ const ENTRIES = {
   "phil": {
     title: "Philosophy",
     body: [
-      "I have proposed Foundational Explanationism: explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures. More broadly I work in philosophy of science on explanation and understanding, including the context-dependent mapping framework—an extension of Strevens' kairetic account—and current work on incomplete laws and the role of constraints in explanation.",
+      "I have proposed Foundational Explanationism. On this view, explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures. More broadly I study explanation and understanding in philosophy of science, including the context-dependent mapping framework, an extension of Strevens' kairetic account.",
+      "Realist commitments depend on how descriptions at different levels relate to one another. My current projects ask how far the no-miracles argument reaches if chains of ever more fundamental descriptions never end. Another project tests whether information-theoretic criteria can decide which coarse-grainings of a system are real patterns. I also study the philosophy of mind and of AI.",
     ],
-    areas: ["philosophy", "foundations"],
-    works: ["explanationism", "kriterion", "stance", "uncertainty", "idealizations"],
+    areas: ["philosophy", "foundations", "cogsci"],
+    works: ["explanationism", "kriterion", "stance", "temporal"],
   },
-  "mind": {
-    title: "Mind & Machines",
+  "cs": {
+    title: "Computer Science",
     body: [
-      "Cognitive science and artificial intelligence: semantics, epistemic regress problems, and what it would take for an AI system to make a scientific discovery. This includes building GRACE, an agentic AI for particle physics experiment design, and critiquing common conceptions of self-healing in agentic systems.",
+      "I build and evaluate AI agents for science. With Justin Hill I developed GRACE, an agentic system that designs particle physics experiments and tests them in first-principles simulation.",
+      "Most of my current research concerns how such agents should be evaluated and checked. A language model may already know the answers it is tested against, and an agent's own self-checks can pass results that are wrong. I therefore study evaluations that control for prior knowledge, along with independent records of the files an agent used and the code it ran. With collaborators I also apply machine learning to predicting cancer drug response.",
     ],
-    areas: ["cogsci", "ai"],
-    works: ["grace", "regress", "functionalism"],
+    areas: ["ai", "verification"],
+    works: ["grace", "audit", "pillbox"],
   },
   "phil+phys": {
     title: "Foundations of Physics",
     body: [
-      "Foundational Explanationism (FE) holds that explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures and entities. FE carries over directly to physics. If commitment is warranted only at the fundamental level, then knowing what we are entitled to say exists means building models of that level: emergent spacetime, algebraic quantum theory, quantum gravity. The physics is motivated by the philosophical view.",
+      "Foundational Explanationism (FE) holds that explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures and entities. FE carries over directly to physics. If commitment is warranted only at the fundamental level, then knowing what we are entitled to say exists means building models of that level, such as emergent spacetime, algebraic quantum theory, and quantum gravity. The physics is motivated by the philosophical view.",
       "The philosophy is equally motivated by the physics. Quantum gravity, effective field theory, and gauge symmetry are the cases where the view is tested, and quantum theory's implications for time, emergence, and ontology raise the questions it has to answer.",
+      "My current projects take up cases in which no single fundamental level may exist. One asks how much the no-miracles argument supports if derivation between levels never ends. Others concern the role of dualities in theory choice and the several bases from which spacetime might emerge.",
     ],
     areas: ["foundations", "mathphys", "philosophy"],
     works: ["explanationism", "temporal", "kriterion", "thesis"],
   },
-  "mind+phys": {
-    title: "Autonomous Experimental Science",
+  "cs+phys": {
+    title: "AI Agents in Particle Physics",
     body: [
       "Can an AI system take part in physics itself, not just automate its workflows? GRACE treats detector design as a constrained search under physical law, using first-principles Monte Carlo simulation as an epistemic oracle rather than predefined optimization heuristics. Earlier, at ANNIE, I used machine learning to classify low-energy muon production.",
+      "Building GRACE raised the question of how to tell when such an agent has done well. An audit of its public runs found that its own physics checks passed every result, including results that were wrong. Since then I have developed evaluations that control for a model's prior knowledge of past experiments, as well as tests of whether agents claim more than they checked. Provenance records that verify an agent's results independently belong to the same program, as do design proposals registered before the decisions they anticipate.",
     ],
-    areas: ["ai", "experiment"],
-    works: ["grace", "eos"],
+    areas: ["ai", "verification", "experiment"],
+    works: ["grace", "audit", "eos"],
   },
-  "mind+phil": {
-    title: "Explanation in Minds and Machines",
+  "cs+phil": {
+    title: "Epistemology of AI Agents",
     body: [
-      "The same questions about explanation, asked of minds and of AI systems: how functionalism explains mental states in a context-dependent way, how regress problems arise for machine reasoning, and what standards a result must meet before it counts as established, whether a person or a machine produced it.",
+      "Much of my research sits where computer science meets epistemology. With J. Lee-Sursin I argued that autonomous self-correction faces a regress. This is because every check on a result calls for a further check on the checker. My current projects locate where that regress stops in the trajectories of real agents. They also ask which standards a result must meet before it counts as established in experimental particle physics, and whether a system could recognize its own creativity.",
+      "Agreement with history is one example. A design agent that proposes the upgrade an experiment later adopted seems to have shown skill. Yet the underlying language model may have read about that upgrade already. In that case the agreement carries little evidence about the agent, and I measure how often this happens.",
+      "Similar questions arise for the reports agents write. Agents often state that a requirement is met when nothing was evaluated, and their own plausibility checks can pass results that are wrong. I therefore argue that a result should rest on an independent provenance record of the files an agent read and wrote and the code it ran. <a href=\"https://github.com/lyuhongju1/hep-prov\">HEP-Prov</a>, an open-source provenance tool for agents in particle physics, puts this view into practice.",
     ],
-    areas: ["cogsci", "philosophy"],
-    works: ["functionalism", "regress", "explanationism"],
+    areas: ["cogsci", "verification", "philosophy"],
+    works: ["regress", "audit"],
   },
-  "mind+phil+phys": {
+  "cs+phil+phys": {
     title: "Toward a Complete Understanding of Nature",
     body: [
-      "The most important problems for a complete understanding of nature come from harnessing three aspects at once: physics, philosophy, and AI. Experiment is a large part of it, and artificial intelligence—especially in experimental physics—is increasingly central to reaching these goals. Philosophy offers guiding principles for the issues this raises, such as epistemic regress and creativity.",
+      "The most important problems for a complete understanding of nature come from harnessing three fields at once, physics, philosophy, and computer science. Experiment is a large part of it, and artificial intelligence, especially in experimental physics, is increasingly central to reaching these goals. Philosophy offers guiding principles for the issues this raises, such as epistemic regress and creativity. Computation also serves philosophy directly. My current project on real patterns, for example, uses a proof and computer experiments on a simple system to test which coarse-grainings count as real.",
       "The goal is the best scientific explanation at the foundational level, the level to which we can assign ontology. The responsibility falls on the scientist-philosopher to guide the process of inquiry and science, and to offer theories of ontology and the metaphysics thereof.",
     ],
     areas: ["ai", "philosophy", "mathphys"],
-    works: ["explanationism", "grace", "regress", "temporal"],
+    works: ["explanationism", "grace", "audit", "regress"],
   },
 };
 
 // Base centers of the three circles in the SVG's coordinate space.
-const CENTERS = { phys: [110, 110], phil: [240, 110], mind: [175, 223] };
+const CENTERS = { phys: [110, 110], phil: [240, 110], cs: [175, 223] };
 // How far each selected circle moves toward the others (0 = stays put, 1 = fully merged).
 // Kept modest so the centered labels don't collide when circles combine.
 const PULL = 0.2;
@@ -123,7 +131,7 @@ function arrow(a, b) {
 }
 
 // Approximate half-widths of each circle's label, in SVG units, for keeping arrows off the text.
-const LABEL_HALF_WIDTH = { phys: 28, phil: 40, mind: 60 };
+const LABEL_HALF_WIDTH = { phys: 28, phil: 40, cs: 64 };
 
 // Distance from a label's center along (nx, ny) to the edge of its text box.
 function exitDist(nx, ny, halfWidth, up, down) {

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evaluating and Verifying AI Agents — Hong Joo Ryoo</title>
+  <meta name="description" content="How AI agents for science should be evaluated and checked, including contamination by hindsight, self-verification, artifact auditing, and provenance.">
+  <link rel="canonical" href="https://hongjooryoo.com/research/verification">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css?v=38">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">Hong Joo Ryoo</a>
+      <nav aria-label="Main">
+        <a href="/research/" aria-current="page">Research</a>
+        <a href="/publications">Publications</a>
+        <a href="/teaching">Teaching</a>
+        <a href="/about-me">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap narrow">
+    <p class="crumb"><a href="/research/">Research</a> / Computer Science</p>
+    <h1>Evaluating and Verifying AI Agents</h1>
+    <p>AI agents now write and run the code behind scientific results. Their written reports are often the only part a scientist checks. My research asks under which conditions such results deserve trust, with particle physics as the test case.</p>
+    <p>Agents also run checks on themselves. In an audit of the public runs of <a href="/research/ai">GRACE</a>, every preserved physics check returned &ldquo;plausible&rdquo; with no issues, including on results that were wrong. In response I proposed <em>calibrated artifact auditing</em>. It re-derives each claim from the most primitive surviving evidence and measures the auditor&rsquo;s own detection rates by injecting known faults. A related project tests how often agents report that a requirement is met when nothing was evaluated.</p>
+    <p>Design agents are often validated by whether they reproduce decisions that experiments later made. Yet language models have read the literature they are tested against. I measure how available historical upgrade decisions already are to the underlying models. I also develop evaluations that control for this, including design proposals registered before the decisions they anticipate.</p>
+    <p>An independent record of the files an agent read and wrote and the code it ran can verify its results without relying on its reports. I am developing <a href="https://github.com/lyuhongju1/hep-prov">HEP-Prov</a>, an open-source provenance tool for agentic analysis in particle physics. Records of this kind should become standard infrastructure, as data-acquisition records already are for experiments.</p>
+    <p>The philosophical side of these questions, including the regress of checks on checkers, is described under <a href="/research/cogsci">Philosophy of mind and AI</a>.</p>
+    <ul class="works">
+      <li><a href="https://github.com/lyuhongju1/grace_audit">Calibrated Artifact Auditing of an Agentic Physics Workflow</a> <span class="venue">— AISciK Workshop, NeurIPS 2026</span></li>
+      <li><a href="https://doi.org/10.48550/arXiv.2602.15039">GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation</a> <span class="venue">— arXiv preprint, 2026 (with J. Hill)</span></li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="mailto:hryoo1@jhu.edu">hryoo1@jhu.edu</a>
+      <a href="https://scholar.google.com/citations?user=MaOhbfsAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-4032-0215">ORCID</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -9,7 +9,7 @@
   --link-underline: rgba(207, 106, 46, .35);
   --phys: #2f5d9e;
   --phil: #b4532a;
-  --mind: #2f7d5b;
+  --cs: #2f7d5b;
   --blend: multiply;
   --serif: "Newsreader", Georgia, "Times New Roman", serif;
   /* One typeface everywhere; --sans is kept as a name for the small-label style. */
@@ -97,7 +97,7 @@ main.wrap { padding-top: 72px; padding-bottom: 72px; }
 @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
 .venn [data-focus="phys"] circle { fill: var(--phys); stroke: var(--phys); }
 .venn [data-focus="phil"] circle { fill: var(--phil); stroke: var(--phil); }
-.venn [data-focus="mind"] circle { fill: var(--mind); stroke: var(--mind); }
+.venn [data-focus="cs"] circle { fill: var(--cs); stroke: var(--cs); }
 .venn-hint { font-size: 0.9rem; font-style: italic; color: var(--muted); margin-top: -8px; text-align: center; }
 .venn-hint button { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 
@@ -115,7 +115,7 @@ main.wrap { padding-top: 72px; padding-bottom: 72px; }
 /* Gentle staggered pulse until the first click, so the circles read as clickable */
 .venn.idle .focus circle { animation: breathe 3.6s ease-in-out infinite; }
 .venn.idle [data-focus="phil"] circle { animation-delay: 1.2s; }
-.venn.idle [data-focus="mind"] circle { animation-delay: 2.4s; }
+.venn.idle [data-focus="cs"] circle { animation-delay: 2.4s; }
 .venn .focus.beckon circle { animation: breathe 2.4s ease-in-out infinite; }
 .venn.idle .focus:hover circle, .venn .focus.beckon:hover circle { animation: none; }
 @keyframes breathe { 0%, 100% { fill-opacity: .06; } 50% { fill-opacity: .26; } }
@@ -125,7 +125,7 @@ main.wrap { padding-top: 72px; padding-bottom: 72px; }
 .dots i { width: 9px; height: 9px; border-radius: 50%; display: block; }
 .dots .phys { background: var(--phys); }
 .dots .phil { background: var(--phil); }
-.dots .mind { background: var(--mind); }
+.dots .cs { background: var(--cs); }
 .areas { font-family: var(--sans); font-size: 0.85rem; margin: 18px 0 6px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {

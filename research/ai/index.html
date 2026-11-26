@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Artificial Intelligence — Hong Joo Ryoo</title>
-  <meta name="description" content="Agentic AI for scientific reasoning: GRACE, an autonomous AI framework for particle physics experiment design and simulation.">
+  <title>AI Agents for Science — Hong Joo Ryoo</title>
+  <meta name="description" content="Agentic AI for scientific reasoning, including GRACE, an autonomous AI framework for particle physics experiment design and simulation.">
   <link rel="canonical" href="https://hongjooryoo.com/research/ai">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css?v=37">
+  <link rel="stylesheet" href="/assets/site.css?v=38">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -30,14 +30,19 @@
   </header>
 
   <main class="wrap narrow">
-    <p class="crumb"><a href="/research/">Research</a> / Mind &amp; Machines</p>
-    <h1>Artificial Intelligence and Autonomous Scientific Reasoning</h1>
+    <p class="crumb"><a href="/research/">Research</a> / Computer Science</p>
+    <h1>AI Agents for Science</h1>
     <figure class="page-figure">
       <img src="/research/ai/AIPIC.png" width="597" height="408" alt="Artificial intelligence research">
     </figure>
     <p>My work in artificial intelligence focuses on the development of <em>agentic systems</em> for scientific reasoning, with particular emphasis on simulation-native autonomy in experimental physics. Rather than treating AI systems as tools for workflow automation or code execution, I investigate how large language models can participate directly in hypothesis formation, experimental design, simulation-driven evaluation, and explanatory synthesis under physical constraints.</p>
     <p>This research program is instantiated in <strong>GRACE</strong> (Generative Reasoning Agentic Control Environment), an autonomous AI framework designed to operate at the upstream level of experimental design in high-energy and nuclear physics. GRACE treats detector design as a constrained search problem under physical law, using first-principles Monte Carlo simulation as an epistemic oracle rather than relying on predefined optimization heuristics.</p>
-    <p>The broader aim of this work is to understand how AI systems can construct, evaluate, and revise explanations in domains where correctness is determined not by benchmarks or labels, but by consistency with physical theory, statistical structure, and simulation-grounded evidence. I am also involved in some medical applications of machine learning models.</p>
+    <p>The broader aim of this work is to understand how AI systems can construct, evaluate, and revise explanations in domains where correctness is determined not by benchmarks or labels, but by consistency with physical theory, statistical structure, and simulation-grounded evidence.</p>
+    <p>Building GRACE also showed how hard it is to tell when such an agent has done well. Much of my current research therefore concerns how agents should be evaluated and checked, as described under <a href="/research/verification">Evaluating and verifying AI agents</a>. With collaborators I also apply machine learning in medicine. Pillbox, for example, predicts cancer drug response while guarding against data leakage between training and test sets.</p>
+    <ul class="works">
+      <li><a href="https://doi.org/10.48550/arXiv.2602.15039">GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation</a> <span class="venue">— arXiv preprint, 2026 (with J. Hill)</span></li>
+      <li><a href="https://doi.org/10.64898/2026.06.08.725572">Pillbox: A Leakage-Aware Foundation-Model Predictor and Lineage-Ceiling Diagnostic for Cancer Drug Response</a> <span class="venue">— bioRxiv preprint, 2026 (with J. Hill et al.)</span></li>
+    </ul>
     <ul class="link-list">
       <li><a href="https://doi.org/10.48550/arXiv.2602.15039">GRACE whitepaper (arXiv)</a></li>
       <li><a href="https://www.xras.org/public/requests/265508-ACCESS-PHY260006">GRACE project compute grant</a></li>
