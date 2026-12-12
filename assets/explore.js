@@ -5,6 +5,7 @@
 const WORKS = {
   explanationism: { title: "Foundational Explanationism", venue: "Ergo, forthcoming", url: "https://philarchive.org/rec/RYOFEW" },
   temporal: { title: "Temporal Ontology and Non-Markovian Quantum Dynamics", venue: "Philosophies, 2026", url: "https://doi.org/10.3390/philosophies11020045" },
+  vectorism: { title: "Quantum Vectorism: Ontology Without the Inner Product", venue: "PhilSci-Archive, 2026", url: "https://philsci-archive.pitt.edu/id/eprint/31990/" },
   kriterion: { title: "What are the Contexts of Complementarities?", venue: "Kriterion, forthcoming", url: "https://doi.org/10.1515/krt-2025-0028" },
   stance: { title: "Towards an Account of Complementarities and Context-Dependence", venue: "Stance, 2025", url: "https://doi.org/10.33043/YMCGR3hB" },
   eos: { title: "Performance of the Eos detector with water", venue: "Physical Review D, 2026 (Eos Collaboration)", url: "https://doi.org/10.1103/7qkt-mnqz" },
@@ -43,10 +44,10 @@ const ENTRIES = {
     title: "Philosophy",
     body: [
       "I have proposed Foundational Explanationism. On this view, explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures. More broadly I study explanation and understanding in philosophy of science, including the context-dependent mapping framework, an extension of Strevens' kairetic account.",
-      "Realist commitments depend on how descriptions at different levels relate to one another. My current projects ask how far the no-miracles argument reaches if chains of ever more fundamental descriptions never end. Another project tests whether information-theoretic criteria can decide which coarse-grainings of a system are real patterns. I also study the philosophy of mind and of AI.",
+      "Realist commitments depend on how descriptions at different levels relate to one another. My current projects ask how far the no-miracles argument reaches if chains of ever more fundamental descriptions never end. Another project tests whether information-theoretic criteria can decide which coarse-grainings of a system are real patterns. In the philosophy of quantum mechanics, I have argued that fundamental ontology needs only a vector, its linear dynamics, and the division into subsystems, from which the inner product can be recovered. I also study the philosophy of mind and of AI.",
     ],
     areas: ["philosophy", "foundations", "cogsci"],
-    works: ["explanationism", "kriterion", "stance", "temporal"],
+    works: ["explanationism", "vectorism", "kriterion", "stance", "temporal"],
   },
   "cs": {
     title: "Artificial Intelligence",
@@ -62,10 +63,11 @@ const ENTRIES = {
     body: [
       "Foundational Explanationism (FE) holds that explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures and entities. FE carries over directly to physics. If commitment is warranted only at the fundamental level, then knowing what we are entitled to say exists means building models of that level, such as emergent spacetime, algebraic quantum theory, and quantum gravity. The physics is motivated by the philosophical view.",
       "The philosophy is equally motivated by the physics. Quantum gravity, effective field theory, and gauge symmetry are the cases where the view is tested. Quantum theory's implications for time, emergence, and ontology raise the questions it has to answer.",
+      "Quantum vectorism asks how little structure fundamental ontology needs. On this view the universe is fundamentally a vector, evolving linearly in a space divided into subsystems, with no inner product assumed. The inner product behind the Born rule is then recovered from the subsystem structure, unique up to scale.",
       "My current projects take up cases in which no single fundamental level may exist. One asks how much the no-miracles argument supports if derivation between levels never ends. Others concern the role of dualities in theory choice and the several bases from which spacetime might emerge.",
     ],
     areas: ["foundations", "mathphys", "philosophy"],
-    works: ["explanationism", "temporal", "kriterion", "thesis"],
+    works: ["explanationism", "vectorism", "temporal", "kriterion", "thesis"],
   },
   "cs+phys": {
     title: "AI Agents in Particle Physics",
