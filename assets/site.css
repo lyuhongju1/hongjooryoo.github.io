@@ -36,6 +36,7 @@ h1 { font-size: 2.2rem; margin: 0 0 .4em; }
 h2 { font-size: 1.35rem; margin: 2.2em 0 .6em; }
 h3 { font-size: 1.1rem; margin: 1.6em 0 .4em; }
 p { margin: 0 0 1em; }
+strong { font-weight: 600; }
 
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 .narrow { max-width: 720px; }

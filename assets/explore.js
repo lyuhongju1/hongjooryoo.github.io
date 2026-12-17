@@ -43,7 +43,7 @@ const ENTRIES = {
   "phil": {
     title: "Philosophy",
     body: [
-      "I have proposed Foundational Explanationism. On this view, explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures. More broadly I study explanation and understanding in philosophy of science, including the context-dependent mapping framework, an extension of Strevens' kairetic account.",
+      "I have proposed <strong>Foundational Explanationism</strong>. On this view, explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures. More broadly I study explanation and understanding in philosophy of science, including the <strong>context-dependent mapping framework</strong>, an extension of Strevens' kairetic account.",
       "Realist commitments depend on how descriptions at different levels relate to one another. My current projects ask how far the no-miracles argument reaches if chains of ever more fundamental descriptions never end. Another project tests whether information-theoretic criteria can decide which coarse-grainings of a system are real patterns. I also study the philosophy of mind and of AI.",
     ],
     areas: ["philosophy", "foundations", "cogsci"],
@@ -61,7 +61,7 @@ const ENTRIES = {
   "phil+phys": {
     title: "Foundations of Physics",
     body: [
-      "Foundational Explanationism (FE) holds that explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures and entities. FE carries over directly to physics. If commitment is warranted only at the fundamental level, then knowing what we are entitled to say exists means building models of that level, such as emergent spacetime, algebraic quantum theory, and quantum gravity. The physics is motivated by the philosophical view. Quantum vectorism applies the same restraint to quantum theory, taking a vector and its subsystem structure as fundamental and recovering the inner product from them.",
+      "<strong>Foundational Explanationism</strong> (FE) holds that explanatory success licenses ontological commitment only when the explanation targets pre-emergent, metaphysically fundamental structures and entities. FE carries over directly to physics. If commitment is warranted only at the fundamental level, then knowing what we are entitled to say exists means building models of that level, such as emergent spacetime, algebraic quantum theory, and quantum gravity. The physics is motivated by the philosophical view. <strong>Quantum vectorism</strong> applies the same restraint to quantum theory, taking a vector and its subsystem structure as fundamental and recovering the inner product from them.",
       "The philosophy is equally motivated by the physics. Quantum gravity, effective field theory, and gauge symmetry are the cases where the view is tested. Quantum theory's implications for time, emergence, and ontology raise the questions it has to answer.",
       "My current projects take up cases in which no single fundamental level may exist. One asks how much the no-miracles argument supports if derivation between levels never ends. Others concern the role of dualities in theory choice and the several bases from which spacetime might emerge.",
     ],
