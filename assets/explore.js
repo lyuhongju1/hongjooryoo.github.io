@@ -6,7 +6,7 @@ const WORKS = {
   explanationism: { title: "Foundational Explanationism", venue: "Ergo, forthcoming", url: "https://philarchive.org/rec/RYOFEW" },
   temporal: { title: "Temporal Ontology and Non-Markovian Quantum Dynamics", venue: "Philosophies, 2026", url: "https://doi.org/10.3390/philosophies11020045" },
   vectorism: { title: "Quantum Vectorism: Ontology Without the Inner Product", venue: "PhilSci-Archive, 2026", url: "https://philsci-archive.pitt.edu/id/eprint/31990/" },
-  kriterion: { title: "What are the Contexts of Complementarities?", venue: "Kriterion, forthcoming", url: "https://doi.org/10.1515/krt-2025-0028" },
+  kriterion: { title: "What are the Contexts of Complementarities?", venue: "Kriterion, 2026", url: "https://doi.org/10.1515/krt-2025-0028" },
   stance: { title: "Towards an Account of Complementarities and Context-Dependence", venue: "Stance, 2025", url: "https://doi.org/10.33043/YMCGR3hB" },
   eos: { title: "Performance of the Eos detector with water", venue: "Physical Review D, 2026 (Eos Collaboration)", url: "https://doi.org/10.1103/7qkt-mnqz" },
   eosDetector: { title: "The Eos detector: a demonstrator of hybrid optical detection technology", venue: "arXiv preprint, 2026 (Eos Collaboration)", url: "https://doi.org/10.48550/arXiv.2607.20285" },
@@ -52,7 +52,7 @@ const ENTRIES = {
   "cs": {
     title: "Artificial Intelligence",
     body: [
-      "I build and evaluate AI agents for science. With Justin Hill I developed GRACE, an agentic system that designs particle physics experiments and tests them in first-principles simulation.",
+      "I build and evaluate AI agents for science. With Justin Hill I developed <strong>GRACE</strong>, an agentic system that designs particle physics experiments and tests them in first-principles simulation.",
       "Most of my current research concerns how such agents should be evaluated and checked. A language model may already know the answers it is tested against. An agent's own self-checks can also pass results that are wrong. I therefore study evaluations that control for prior knowledge, along with independent records of the files an agent used and the code it ran. With collaborators I also apply machine learning to predicting cancer drug response.",
     ],
     areas: ["ai", "verification"],
@@ -71,7 +71,7 @@ const ENTRIES = {
   "cs+phys": {
     title: "AI Agents in Particle Physics",
     body: [
-      "Can an AI system take part in physics itself, not just automate its workflows? GRACE treats detector design as a constrained search under physical law, using first-principles Monte Carlo simulation as an epistemic oracle rather than predefined optimization heuristics. Earlier, at ANNIE, I used machine learning to classify low-energy muon production.",
+      "Can an AI system take part in physics itself, not just automate its workflows? <strong>GRACE</strong> treats detector design as a constrained search under physical law, using first-principles Monte Carlo simulation as an epistemic oracle rather than predefined optimization heuristics. Earlier, at ANNIE, I used machine learning to classify low-energy muon production.",
       "Building GRACE raised the question of how to tell when such an agent has done well. An audit of its public runs found that its own physics checks passed every result, including results that were wrong. Since then I have developed evaluations that control for a model's prior knowledge of past experiments, as well as tests of whether agents claim more than they checked. Provenance records that verify an agent's results independently belong to the same program, as do design proposals registered before the decisions they anticipate.",
     ],
     areas: ["ai", "verification", "experiment"],
