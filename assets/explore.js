@@ -12,7 +12,7 @@ const WORKS = {
   eosDetector: { title: "The Eos detector: a demonstrator of hybrid optical detection technology", venue: "arXiv preprint, 2026 (Eos Collaboration)", url: "https://doi.org/10.48550/arXiv.2607.20285" },
   pmt: { title: "Characterization of the Hamamatsu 8-inch R14688-100 PMT", venue: "Journal of Instrumentation, 2024", url: "https://doi.org/10.1088/1748-0221/19/02/P02032" },
   grace: { title: "GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation", venue: "arXiv preprint, 2026 (with J. Hill)", url: "https://doi.org/10.48550/arXiv.2602.15039" },
-  audit: { title: "Calibrated Artifact Auditing of an Agentic Physics Workflow", venue: "AISciK Workshop, NeurIPS 2026", url: "https://aiscik.github.io/papers/#paper=t1WYPAJFXi" },
+  audit: { title: "Calibrated Artifact Auditing of an Agentic Physics Workflow", venue: "AISciK Workshop, NeurIPS 2026", url: "https://neurips.cc/virtual/2026/loc/atlanta/165477" },
   stoppers: { title: "Where Self-Correction Stops: Locating Regress-Stoppers in Agent Trajectories", venue: "AAAI-27 Bridge Program on Bench2Evidence (with J. Lee-Sursin)", url: "https://openreview.net/forum?id=AOzkg1vX5i" },
   pillbox: { title: "Pillbox: A Leakage-Aware Foundation-Model Predictor and Lineage-Ceiling Diagnostic for Cancer Drug Response", venue: "bioRxiv preprint, 2026 (with J. Hill et al.)", url: "https://doi.org/10.64898/2026.06.08.725572" },
   uncertainty: { title: "Concerning Multiple Context-Dependence, Uncertainty, and Understanding", venue: "PhilSci-Archive, 2024", url: "https://philsci-archive.pitt.edu/id/eprint/23535" },
