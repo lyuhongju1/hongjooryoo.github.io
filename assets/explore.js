@@ -17,7 +17,7 @@ const WORKS = {
   pillbox: { title: "Pillbox: A Leakage-Aware Foundation-Model Predictor and Lineage-Ceiling Diagnostic for Cancer Drug Response", venue: "bioRxiv preprint, 2026 (with J. Hill et al.)", url: "https://doi.org/10.64898/2026.06.08.725572" },
   uncertainty: { title: "Concerning Multiple Context-Dependence, Uncertainty, and Understanding", venue: "PhilSci-Archive, 2024", url: "https://philsci-archive.pitt.edu/id/eprint/23535" },
   idealizations: { title: "The Role of Idealizations in Context-Dependent Mapping", venue: "PhilSci-Archive, 2024", url: "https://philsci-archive.pitt.edu/23570/" },
-  regress: { title: "A Regress Argument Concerning Autonomous Self-Correction in AI Agents", venue: "PhilSci-Archive, 2026 (with J. Lee-Sursin)", url: "https://philsci-archive.pitt.edu/id/eprint/30629/" },
+  regress: { title: "A Regress Argument Concerning Autonomous Self-Correction in AI Agents", venue: "PhilSci-Archive, 2026 (with J. Lee-Sursin)", url: "https://philsci-archive.pitt.edu/id/eprint/32041/" },
   thesis: { title: "Quantum experimentation, field theory computation, and the hard and soft modes of the black hole final state", venue: "Physics honors thesis, 2023", url: "https://doi.org/10.13140/RG.2.2.28112.52483" },
 };
 
