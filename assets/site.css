@@ -191,3 +191,16 @@ main.wrap { padding-top: 72px; padding-bottom: 72px; }
   .research-groups { grid-template-columns: 1fr; gap: 8px; }
   .site-header nav { gap: 16px; }
 }
+
+/* Research page: faint field drawings in the margins. */
+.backdrop { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.backdrop .plate { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; }
+.backdrop .plate.on { opacity: 1; }
+/* Margin drawings at a fixed size, centred on the page; base at 15%, traced lines at 80% */
+.backdrop .plate svg { position: absolute; top: 50%; left: 50%; width: 1440px; height: 900px; margin: -450px 0 0 -720px; display: block; }
+.backdrop .plate > svg { opacity: .15; }
+.backdrop .glow { position: absolute; inset: 0; opacity: .8; }
+.backdrop .glow svg * { stroke-width: 2.2px; }
+.plate-phys { color: var(--phys); } .plate-phil { color: var(--phil); } .plate-cs { color: var(--cs); }
+.site-header, main, .site-footer { position: relative; z-index: 1; }
+@media (prefers-reduced-motion: reduce) { .backdrop .plate { transition: none; } }
